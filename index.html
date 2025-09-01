@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>مدیریت زمان - Pomodoro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>مدیریت زمان با تکنیک پومودورو</h1>
+
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="موضوع کار را وارد کنید...">
+      <button id="setTask">ثبت</button>
+    </div>
+
+    <div id="task-display">📝 موضوع: <span id="taskText">هنوز وارد نشده</span></div>
+
+    <div id="timer">25:00</div>
+
+    <div class="buttons">
+      <button id="start">شروع</button>
+      <button id="pause">توقف</button>
+      <button id="reset">ریست</button>
+    </div>
+
+    <div class="status">
+      <p id="status-text">⏱ زمان کار</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
